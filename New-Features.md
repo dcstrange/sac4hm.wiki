@@ -18,6 +18,8 @@ Script here.
 
 3. 更丰富的测评
    - 新的workload。验证了SNIA提供的systor17的traces。
+   - RW混合模式下，添加了与“固定读写缓存空间”的对比试验。
+   - 添加了LRU-Zone对比算法
 
 4. 开源lib。方便调用。
 

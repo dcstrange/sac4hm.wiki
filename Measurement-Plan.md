@@ -8,18 +8,18 @@ Exp1
 
 | cache space | 16GB | 24GB | 32GB | 40GB |
 | ----------- | ---- | ---- | ---- | ---- |
-| cars        |      |      |      |      |
-| most        |      |      |      |      |
+| cars        |   ✔   |  ✔    |  ✔    |  ✔    | 
+| most        |   ✔   |  ✔    |  ✔    |  ✔    | 
 | lruzone     |      |      |      |      |
 
 
 
-Exp2 Emu
+✅Exp2 Emu 
 
 | cache space  | 16GB | 24GB | 32GB | 40GB |
 | ------------ | ---- | ---- | ---- | ---- |
-| cars         |      |      |      |      |
-| cars-partRMW |      |      |      |      |
+| cars         |   ✔   |  ✔    |  ✔    |  ✔    |
+| cars-partRMW |   ✔   |  ✔    |  ✔    |  ✔    |
 
 
 
@@ -29,7 +29,7 @@ Exp1
 
 | cache space | 16GB | 24GB | 32GB | 40GB |
 | ----------- | ---- | ---- | ---- | ---- |
-| cars        |      |      |      |      |
+| cars        |  ✔    |      |      |      |
 | cars 3-7    |      |      |      |      |
 | cars 5-5    |      |      |      |      |
 | cars 7-3    |      |      |      |      |

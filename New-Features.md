@@ -11,6 +11,7 @@ Script here.
 
 
 2. 模型常规升级
+   - DM的写流程增加了选择性的write-through。
    - 代价模型升级
         - partial RMW的代价随partial size呈线性
         - 分条件讨论
@@ -25,6 +26,8 @@ Script here.
 
 
 3. future work
+   - 考虑是否要验证在精准识别ARS block下的效果。
+   - ARS识别本身也是一个课题。
 
 
   
